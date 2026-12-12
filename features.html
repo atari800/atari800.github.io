@@ -22,11 +22,19 @@
 
 <div id="Content">
 	<h1>Features</h1>
-	<p>Atari800 is in a mature state and offers a rich set of features:</p>
+	<p>Atari800 is in a mature state and offers a rich set of features (not all of them are available on all platforms):</p>
 	  <ul>
-        <li>Atari 400, 800, 600 XL, 800XL, 130XE, 5200 Games System.</li>
+        <li>Atari 400, 800, 1200XL, 600XL, 800XL, 65XE, 130XE, 800XE, XE Game System,
+  5200 SuperSystem, and also the 1400XL and 1450XLD prototypes.</li>
 
-        <li>130XE compatible memory expansions: 320K, 576K, 1088K.</li>
+        <li>Runs out of the box: free replacements of the Atari OS and BASIC (from the
+  Altirra project) are built in, and the original ROMs can be downloaded
+  automatically.</li>
+
+        <li>Configurable 400/800 RAM size between 8 and 48 KB, Axlon and Mosaic memory
+  expansions.</li>
+
+        <li>130XE compatible memory expansions: 192K, 320K, 576K, 1088K. MapRAM.</li>
 
         <li>Optional 4K RAM between 0xc000 and 0xcfff in 400/800 mode.</li>
 
@@ -38,16 +46,20 @@
 
         <li>Player/Missile Graphics, exact priority control and collision detection.</li>
 
-        <li>Exact POKEY  registers (sound and random number generator).</li>
+        <li>Exact POKEY shift registers (sound and random number generator).</li>
 
         <li>8 disk drives, emulated at computer-to-drive communication
   and fast patched SIO levels.</li>
 
-        <li>ATR, XFD, DCM, ATR.GZ and XFD.GZ disk images.</li>
+        <li>ATR, XFD, DCM, PRO, ATX, ATR.GZ and XFD.GZ disk images.</li>
+
+        <li>Zipped disk images can be mounted directly from the Internet.</li>
+
+        <li>FujiNet support over the network (NetSIO).</li>
 
         <li>Direct loading of Atari executable files and Atari BASIC programs.</li>
 
-        <li>42 cartridge types, raw and CART .</li>
+        <li>114 cartridge types, raw and CART format.</li>
 
         <li>Cassette recorder, raw and CAS images.</li>
 
@@ -57,13 +69,13 @@
 
         <li>Current emulation state can be saved in a state file.</li>
 
-        <li>Sound support on Unix using "/dev/dsp".</li>
-
         <li>Stereo (two POKEYs) emulation.</li>
 
         <li>Joystick controller using numeric keypad.</li>
 
-        <li>Real joystick support.</li>
+        <li>Real joysticks, gamepads and paddles, with configurable buttons (SDL2).</li>
+
+        <li>On-screen keyboard that can be controlled with a joystick.</li>
 
         <li>Paddles, Atari touch tablet, Koala pad, light pen, light gun,
   ST/Amiga mouse, Atari trak-ball, joystick and Atari 5200 analog
@@ -76,11 +88,22 @@
 
         <li>Screen snapshots (normal and interlaced) to PCX and PNG files.</li>
 
-        <li>Sound output may be written to WAV files.</li>
+        <li>Sound output may be written to WAV or MP3 files.</li>
+
+        <li>Video with sound may be recorded to AVI files.</li>
+
+        <li>Input events may be recorded to a file and played back later.</li>
 
         <li>User interface on all versions supporting bitmapped graphics.</li>
 
         <li>R: device (the Atari850 serial ports) mapped to net or real serial port.</li>
+
+        <li>80 column cards: XEP80, Austin Franklin 80 and Bit3 Full View 80.</li>
+
+        <li>MIO and Black Box emulation.</li>
+
+        <li>The emulator core is available as a library (libatari800) for embedding in
+  other programs.</li>
 	  </ul>
 
 	<h2>Supported operating systems</h2>
@@ -89,12 +112,15 @@
   Since some of these machines can run several different operating systems
   here is the (incomplete) list of operating systems where Atari800 runs:</p>
       <ul>
-        <li><a href="http://www.debian.org/releases/woody/releasenotes">All 11 Debian GNU/Linux platforms</a></li>
-        <li>MS DOS</li>
+        <li>Linux (PC, Raspberry Pi and others) and other Unix systems</li>
         <li>MS Windows</li>
+        <li>macOS (Apple Silicon and Intel)</li>
+        <li>Android</li>
+        <li>TOS and compatible (Atari TT/Falcon, FireBee)</li>
+        <li>Sega Dreamcast</li>
+        <li>Sony PlayStation 2</li>
+        <li>MS DOS</li>
         <li>MS WinCE</li>
-        <li>MacOS X/PPC</li>
-        <li>TOS</li>
         <li>BeOS</li>
         <li>OS/2</li>
         <li>Amiga</li>
